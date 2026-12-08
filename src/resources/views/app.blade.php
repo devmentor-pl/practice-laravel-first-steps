@@ -4,6 +4,6 @@
 
     </head>
     <body class="font-sans antialiased">
-        Hello
+        Mój pierwszy projekt z frameworkiem Laravel
     </body>
 </html>
