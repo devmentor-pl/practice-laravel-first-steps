@@ -10,4 +10,4 @@ Route::get('/about', function () {
     return view('about');
 });
 
-Route::view('/firsStep', 'firstStep');
+Route::view('/firstStep', 'firstStep');
